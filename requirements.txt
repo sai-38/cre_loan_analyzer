@@ -1,0 +1,5 @@
+google-adk
+pandas
+google-cloud-aiplatform
+google-cloud-logging
+python-dotenv
